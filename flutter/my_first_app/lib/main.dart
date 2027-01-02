@@ -11,6 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: const Color.fromARGB(255, 36, 36, 36),
         body: Center(
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
             children: [
               CircleAvatar(
                 radius: 50,
-                backgroundImage: AssetImage('assets/images/profile.jpg'),
+                backgroundImage: AssetImage('assets/images/Screenshot 2027-01-02 113805.png'),
               ),
               SizedBox(height: 20,),
               Text(
